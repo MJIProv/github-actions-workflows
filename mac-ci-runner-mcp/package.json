@@ -1,0 +1,24 @@
+{
+  "name": "mac-ci-runner-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for the self-hosted GitHub Actions runners on the Mac: status, queue, logs, disk and I/O health",
+  "type": "module",
+  "bin": { "mac-ci-runner-mcp-server": "dist/index.js" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "engines": { "node": ">=20.3" },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
